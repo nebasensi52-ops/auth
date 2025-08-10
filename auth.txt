@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "ip": "192.168.1.100",
+      "username": "muleke_arrombado",
+      "password": "senhaF0d4#2025",
+      "hwid": "ABC123-XYZ789",
+      "last_access": "2025-08-10T01:11:00-03:00",
+      "approved": true,
+      "expiration": "2025-12-31T23:59:59-03:00"
+    },
+    {
+      "ip": "172.16.0.50",
+      "username": "otario_comedia",
+      "password": "troux4#123",
+      "hwid": "DEF456-KLM012",
+      "last_access": "2025-08-09T15:30:00-03:00",
+      "approved": false,
+      "expiration": "2025-09-01T00:00:00-03:00"
+    }
+  ]
+}
